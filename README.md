@@ -4,10 +4,18 @@
 Principal Engineer with 16+ years in IT consulting, software dev & data architecture.  
 Now focused on Agentic AI—building autonomous agents that learn, collaborate, and boost decision‑making.
 
-### 🚀 Key Projects
+### 🚀 Key Personal Projects
 - **Medical Agent** – AI assistant for diagnosis & treatment planning (private project, opensource soon).
 - **Fact‑Checking Agent** – AI agent for checking and verify news, annoucement on the bias aspect of the information (private project, opensource soon)
 - **AGI Research** – Multi‑modal learning & emergent reasoning (research project)
+
+### My Tech Stack
+- **Languages:** Python, Javascript
+- **AI/ML:** TensorFlow, PyTorch, Agentic AI, LangChain, Langgraph, OpenAI API, MCP, Retrieval‑Augmented Generation (RAG)
+- **Infrastructure:** Kubernetes, Helm, Terraform, AWS
+- **ML Ops:** MLflow, SageMaker, Kubeflow Pipelines
+
+I’m passionate about turning complex business challenges into agentic AI solutions that scale, perform, and remain human‑friendly. If you’re interested in collaborating or just want to chat about the future of autonomous systems, feel free to reach out!
 
 ### 📬 Contact
 - Email: tphanqc@gmail.com
