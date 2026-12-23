@@ -1,7 +1,7 @@
 # 👋 Hi, I’m Thomas Phan
 
 ### 🔧 About Me
-Principal Engineer with 18+ years in IT consulting, software dev, cybersecurity, agentic AI & data architecture.  
+Principal Engineer with 19+ years in IT consulting, software dev, cybersecurity, agentic AI & data architecture.  
 Now focused on Agentic AI—building autonomous agents that learn, collaborate, and boost decision‑making.
 
 ### 🚀 Key Personal Projects
