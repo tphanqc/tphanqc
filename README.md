@@ -1,13 +1,14 @@
 # 👋 Hi, I’m Thomas Phan
 
 ### 🔧 About Me
-Principal Engineer with 17+ years in IT consulting, software dev & data architecture.  
+Principal Engineer with 18+ years in IT consulting, software dev, cybersecurity, agentic AI & data architecture.  
 Now focused on Agentic AI—building autonomous agents that learn, collaborate, and boost decision‑making.
 
 ### 🚀 Key Personal Projects
 - **Medical Agent** – AI assistant for diagnosis & treatment planning (private project, opensource soon).
 - **Fact‑Checking Agent** – AI agent for checking and verify news, annoucement on the bias aspect of the information (private project, opensource soon)
 - **TriACE** - TriACE is an open-source implementation of the high-performance Agentic Context Engineering (ACE) framework (private project, in progress opensource when finished)
+- **TP-SentinelOS** - An open-source, modular, multi-agent AI security platform designed to discover threats, investigate incidents, correlate multi-domain intelligence, assess risk, and execute human-governed, verified security responses
 - **AGI Research** – Multi‑modal learning & emergent reasoning (research project)
 
 ### My Tech Stack
